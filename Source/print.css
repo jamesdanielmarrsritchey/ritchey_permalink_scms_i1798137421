@@ -1,0 +1,4 @@
+/* Description: Print only the text and its attribution. */
+.header_section, #redirect { display: none; }
+html:root[data-theme] body { background: white; color: black; --surface: white; --quiet: #333; --link: #12376a; --purple: #743796; }
+h2, h3, blockquote, .rml_blockmessage { break-after: avoid; }

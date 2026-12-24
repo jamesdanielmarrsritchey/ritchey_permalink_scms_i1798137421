@@ -1,2 +1,3 @@
-# ritchey_permalink_scms_i1798137421
-A static CMS webpage for managing an individual permalink
+# Readme
+
+This file is here for compatibility purposes. Read "/Meta/Meta.txt", "/Meta/Description.txt", and "/Meta/Notes.txt" instead.
